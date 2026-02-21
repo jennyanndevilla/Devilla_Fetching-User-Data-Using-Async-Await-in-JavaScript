@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("Luh sinoka.avif");
+    background-size: cover;
+    text-align: center;
+    margin: 0;
+    padding: 40px;
+}
+h2 {
+    color: white;
+    font-size: 40px; 
+    font-weight: bold;
+}
+   
+#users {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px; 
+    perspective: 1000px;
+}
+
+.user-card {
+    transition: all 0.4s ease;
+    width: 320px;       
+    padding: 25px;      
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(241, 230, 230, 0.3);
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    
+}
+.user-card.active {
+    transform: scale(1.3) translateY(-10px); 
+    background: #2da196; 
+    box-shadow: 0 20px 40px;
+    
+}
+.user-card h3 {
+    margin-top: 0;
+    color:white;
+    font-size: 27px;
+    font-weight: bold;
+
+}
+.user-card p {
+    margin: 8px 0;
+}
